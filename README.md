@@ -1,13 +1,15 @@
 # Indoor Object Detection for Mobile Robots: YOLOv8 vs RT-DETR
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Ultralytics](https://img.shields.io/badge/Ultralytics-YOLOv8%20%7C%20RT--DETR-111F68)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PiotrGren/indoor-object-detection-yolov8-rtdetr/blob/main/04_yolov8-vs-rtdetr/train_and_evaluate.ipynb)
-![License](https://img.shields.io/badge/License-MIT-green)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Ultralytics-YOLOv8%20%7C%20RT--DETR-111F68" alt="Ultralytics">
+  <img src="https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white" alt="PyQt5">
+  <a href="https://colab.research.google.com/github/PiotrGren/indoor-object-detection-yolov8-rtdetr/blob/main/04_yolov8-vs-rtdetr/train_and_evaluate.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
 
 An end-to-end computer vision pipeline for indoor scenes recorded by mobile robots. It covers pretrained-model inference, data labeling, a custom annotation tool, and the training and comparison of two modern object detectors on a held-out test set.
 
