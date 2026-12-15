@@ -1,0 +1,23 @@
+# Data, archives, weights (weights are in GitHub Releases)
+data/
+*.zip
+*.weights
+*.h5
+*.pt
+
+# Third-party script (see README)
+01_yolov3-scene-metadata/content/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Generated outputs
+outputs/
+checkpoints/
+
+# IDE
+.idea/
