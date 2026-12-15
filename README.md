@@ -149,4 +149,4 @@ Course project for *Machine Learning in Python*, part of the M.Sc. in Computer S
 
 ## License
 
-Code: MIT. Dataset: MDDRobots, CC BY 4.0. Please cite the original authors.
+Code and trained weights: AGPL-3.0, because the project uses Ultralytics, whose code and trained models are licensed under AGPL-3.0. Dataset: MDDRobots, CC BY 4.0. Please cite the original authors.
