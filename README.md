@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV">
   <img src="https://img.shields.io/badge/PyQt5-41CD52?logo=qt&logoColor=white" alt="PyQt5">
   <a href="https://colab.research.google.com/github/PiotrGren/indoor-object-detection-yolov8-rtdetr/blob/main/04_yolov8-vs-rtdetr/train_and_evaluate.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+    <img src="https://img.shields.io/badge/License-AGPL--3.0-blue" alt="License">
 </p>
 
 An end-to-end computer vision pipeline for indoor scenes recorded by mobile robots. It covers pretrained-model inference, data labeling, a custom annotation tool, and the training and comparison of two modern object detectors on a held-out test set.
